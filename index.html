@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap"
+    rel="stylesheet">
+  <title>TechStore</title>
+</head>
+
+<body>
+  <div class="container">
+    <header class="header decorated">
+      <h1 class="header__logo">
+        <a href="/" class="header__link">
+          <img src="./public/assets/images/svg/logo.svg" alt="TechStore - Home" class="header__img">
+        </a>
+      </h1>
+
+      <button class="header__burger" aria-label="Open menu" aria-expanded="false" aria-controls="primary-navigation">
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="header__nav-container">
+        <nav id="primary-navigation" class="nav" aria-label="Primary navigation">
+          <ul class="nav__list">
+
+            <li class="nav__item">
+              <a href="/" class="nav__link">
+                Home
+              </a>
+            </li>
+
+            <li class="nav__item nav__item--has-submenu">
+
+              <button class="nav__submenu-toggle" aria-expanded="false" aria-controls="submenu-shop">
+                Shop
+              </button>
+
+              <ul id="submenu-shop" class="nav__submenu" hidden>
+                <li><a href="#" class="nav__submenu-link">Phones</a></li>
+                <li><a href="#" class="nav__submenu-link">Laptops</a></li>
+                <li><a href="#" class="nav__submenu-link">Accessories</a></li>
+              </ul>
+
+            </li>
+
+
+            <li class="nav__item nav__item--has-submenu">
+
+              <button class="nav__submenu-toggle" aria-expanded="false" aria-controls="submenu-collections">
+                Collections
+              </button>
+
+              <ul id="submenu-collections" class="nav__submenu" hidden>
+                <li><a href="#" class="nav__submenu-link">Summer</a></li>
+                <li><a href="#" class="nav__submenu-link">Winter</a></li>
+              </ul>
+
+            </li>
+
+
+            <li class="nav__item nav__item--has-submenu">
+
+              <button class="nav__submenu-toggle" aria-expanded="false" aria-controls="submenu-company">
+                Company
+              </button>
+
+              <ul id="submenu-company" class="nav__submenu" hidden>
+                <li><a href="#" class="nav__submenu-link">About</a></li>
+                <li><a href="#" class="nav__submenu-link">Reviews</a></li>
+                <li><a href="#" class="nav__submenu-link">Photos</a></li>
+                <li><a href="#" class="nav__submenu-link">Gift Boxes</a></li>
+                <li><a href="#" class="nav__submenu-link">Contact</a></li>
+                <li><a href="#" class="nav__submenu-link">Careers</a></li>
+              </ul>
+
+            </li>
+
+
+            <li class="nav__item nav__item--has-submenu">
+
+              <button class="nav__submenu-toggle" aria-expanded="false" aria-controls="submenu-support">
+                Support
+              </button>
+
+              <ul id="submenu-support" class="nav__submenu" hidden>
+                <li><a href="#" class="nav__submenu-link">Contact</a></li>
+                <li><a href="#" class="nav__submenu-link">FAQ</a></li>
+              </ul>
+
+            </li>
+
+          </ul>
+
+        </nav>
+      </div>
+
+
+    </header>
+    <main>
+
+      <!-- slider -->
+      <section class="promo-slider" aria-label="Promotional products">
+        <h2 class="visually-hidden">Promotions</h2>
+
+        <ul class="promo-slider__list">
+          <li class="promo-slider__slide">
+            <article class="promo-card">
+              <img src="./public/assets/images/slide3.jpg" alt="New arrivals collection" class="promo-card__image" />
+
+              <div class="promo-card__content">
+                <h3 class="promo-card__title">New Arrivals</h3>
+
+                <a href="#" class="btn promo-card__button">View Product</a>
+              </div>
+            </article>
+          </li>
+
+          <li class="promo-slider__slide">
+            <article class="promo-card">
+              <img src="./public/assets/images/slide4.jpg" alt="Spring collection" class="promo-card__image" />
+
+              <div class="promo-card__content">
+                <h3 class="promo-card__title">Spring Collection</h3>
+
+                <a href="#" class="btn promo-card__button">View Product</a>
+              </div>
+            </article>
+          </li>
+
+          <li class="promo-slider__slide">
+            <article class="promo-card">
+              <img src="./public/assets/images/slide6.jpg" alt="Summer collection" class="promo-card__image" />
+
+              <div class="promo-card__content">
+                <h3 class="promo-card__title">Summer collectionn</h3>
+
+                <a href="#" class="btn promo-card__button">
+                  View Product
+                </a>
+              </div>
+            </article>
+          </li>
+
+          <li class="promo-slider__slide">
+            <article class="promo-card">
+              <img src="./public/assets/images/slide5.jpg" alt="Autumn collection" class="promo-card__image" />
+
+              <div class="promo-card__content">
+                <h3 class="promo-card__title">Autumn Collection</h3>
+
+                <a href="#" class="btn promo-card__button">
+                  View Product
+                </a>
+              </div>
+            </article>
+          </li>
+
+        </ul>
+
+      </section>
+
+
+      <ul class="breadcrumbs">
+        <li class="breadcrumbs__item"><a href="#" class="breadcrumbs__link">Home</a></li>
+        <li class="breadcrumbs__item"><a href="#" class="breadcrumbs__link">Electronics</a></li>
+        <li class="breadcrumbs__item"><a href="#" class="breadcrumbs__link">Smartphones</a></li>
+        <li class="breadcrumbs__item"><a href="#" class="breadcrumbs__link">Android</a></li>
+        <li class="breadcrumbs__item"><a href="#" class="breadcrumbs__link">Samsung</a></li>
+        <li class="breadcrumbs__item">Samsung Galaxy</li>
+      </ul>
+
+      <section class="rating" aria-labelledby="rating-title">
+        <h2 class="visually-hidden" id="rating-title">Customer rating information</h2>
+        <div class="rating__body">
+          <ul class="rating__stars" aria-label="Rated 5 out of 5 stars">
+            <li class="rating__star" aria-hidden="true">
+              <img src="./public/assets/images/svg/star.svg" alt="" class="rating__star-icon">
+            </li>
+            <li class="rating__star" aria-hidden="true">
+              <img src="./public/assets/images/svg/star.svg" alt="" class="rating__star-icon">
+            </li>
+            <li class="rating__star" aria-hidden="true">
+              <img src="./public/assets/images/svg/star.svg" alt="" class="rating__star-icon">
+            </li>
+            <li class="rating__star" aria-hidden="true">
+              <img src="./public/assets/images/svg/star.svg" alt="" class="rating__star-icon">
+            </li>
+            <li class="rating__star" aria-hidden="true">
+              <img src="./public/assets/images/svg/star.svg" alt="" class="rating__star-icon">
+            </li>
+          </ul>
+          <h2 class="rating__title">Loved by tons of people! Real users, real results.</h2>
+          <p class="rating__text">
+            Rated 4.8 out of 5 by over 7,809 customers — from dread beginners to seasoned pros.
+          </p>
+        </div>
+        <a href="#" class="btn">View Product</a>
+      </section>
+
+
+      <section class="recomendations" aria-labelledby="products-title">
+        <h2 id="products-title" class="recomendations__title">You May Also Like</h2>
+        <ul class="recomendations__grid">
+          <li class="recomendations__item">
+            <article class="product-card">
+              <a href="#" class="product-card__image-link">
+                <button class="btn btn--rounded btn-icon__favorite"></button>
+                <img src="./public/assets/images/apple.jpg" alt="Apple iPhone 15 Pro" class="product-card__image"
+                  loading="lazy" decoding="async" />
+              </a>
+
+              <div class="product-card__content">
+                <h4 class="product-card__title"><a href="#">iPhone 15 Pro</a></h4>
+                <ul class="product-card__features">
+                  <li class="product-card__features-item">256GB</li>
+                  <li class="product-card__features-item">8GB RAM</li>
+                  <li class="product-card__features-item">Black</li>
+                </ul>
+
+                <div class="product-card__price">
+                  <b class="product-card__price-current">$999</b>
+                  <span class="product-card__price-old">$1,199</span>
+                </div>
+
+                <button href="#" class="btn product-card__button">Add</button>
+              </div>
+            </article>
+          </li>
+
+          <li class="recomendations__item">
+            <article class="product-card product-card--favorite-added">
+              <a href="#" class="product-card__image-link">
+                <button class="btn btn--rounded btn-icon__favorite"></button>
+                <img src="./public/assets/images/google-pixel-8.jpg" alt="Google Pixel 8" class="product-card__image"
+                  loading="lazy" decoding="async" />
+              </a>
+
+              <div class="product-card__content">
+                <h4 class="product-card__title"><a href="#">Google Pixel 8</a></h4>
+                <ul class="product-card__features">
+                  <li class="product-card__features-item">128GB</li>
+                  <li class="product-card__features-item">8GB RAM</li>
+                  <li class="product-card__features-item">Hazel</li>
+                </ul>
+
+                <div class="product-card__price">
+                  <b class="product-card__price-current">$599</b>
+                  <span class="product-card__price-old">$699</span>
+                </div>
+
+                <button href="#" class="btn product-card__button">Add</button>
+              </div>
+            </article>
+          </li>
+        </ul>
+
+        <article class="product-card product-card--featured" aria-labelledby="featured-product-title">
+          <h2 class="visually-hidden" id="featured-product-title">Featured Product</h2>
+          <a href="#" class="product-card__image-link">
+            <button class="btn btn--rounded btn-icon__favorite"></button>
+            <img src="./public/assets/images/samsung.jpg" alt="Google Pixel 8" class="product-card__image"
+              loading="lazy" decoding="async" />
+          </a>
+
+          <div class="product-card__content">
+            <div class="product-card__badge">New Release</div>
+            <h4 class="product-card__title"><a href="#">Samsung Galaxy S24 Ultra</a></h4>
+            <ul class="product-card__features">
+              <li class="product-card__features-item">256GB</li>
+              <li class="product-card__features-item">8GB RAM</li>
+              <li class="product-card__features-item">Black</li>
+            </ul>
+
+            <div class="product-card__price">
+              <b class="product-card__price-current">$599</b>
+              <span class="product-card__price-old">$699</span>
+            </div>
+
+            <button href="#" class="btn product-card__button">View Product</button>
+          </div>
+        </article>
+
+      </section>
+
+      <section class="contact" aria-labelledby="contact-title">
+        <h2 class="contact__title" id="contact-title">Get in Touch</h2>
+        <form class="form">
+          <div class="form__grid">
+            <div class="form__field form__field--success">
+              <label class="form__label">
+                Name <span aria-hidden="true">*</span>
+                <input type="text" class="form__input" placeholder="Name" required autocomplete="name">
+              </label>
+              <p class="form__hint" id="email-hint">Please fill in all fields marked with an asterisk (*)! Please note
+                our Privacy
+                policy.</p>
+            </div>
+            <div class="form__field form__field--error">
+              <label class="form__label">
+                Email <span aria-hidden="true">*</span>
+                <input type="email" class="form__input" placeholder="Email" required autocomplete="email"
+                  aria-describedby="email-hint">
+              </label>
+              <p class="form__hint" id="email-hint">Please fill in all fields marked with an asterisk (*)! Please note
+                our Privacy
+                policy.</p>
+            </div>
+
+            <div class="form__field form__field-textarea">
+              <label class="form__label">
+                Message <span aria-hidden="true">*</span>
+                <textarea name="message" class="form__textarea" disabled placeholder="Message" rows="4"
+                  required></textarea>
+              </label>
+            </div>
+          </div>
+
+          <button class="btn" type="submit">Send Message</button>
+        </form>
+      </section>
+
+    </main>
+    <footer class="footer">
+      <ul class="footer__list">
+        <li class="footer__item">
+          <a href="#" class="btn btn--rounded footer__link">
+            <img src="./public/assets/images/svg/home.svg" alt="">
+          </a>
+        </li>
+        <li class="footer__item">
+          <a href="#" class="btn btn--rounded footer__link">
+            <img src="./public/assets/images/svg/catalog.svg" alt="">
+          </a>
+        </li>
+        <li class="footer__item">
+          <a href="#" class="btn btn--rounded footer__link">
+            <img src="./public/assets/images/svg/Favorite.svg" alt="">
+          </a>
+        </li>
+        <li class="footer__item">
+          <a href="#" class="btn btn--rounded footer__link">
+            <img src="./public/assets/images/svg/shopping-basket.svg" alt="">
+          </a>
+        </li>
+      </ul>
+    </footer>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

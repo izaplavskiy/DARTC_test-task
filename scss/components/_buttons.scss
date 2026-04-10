@@ -1,0 +1,107 @@
+%button-base {
+    font-family: 'Figtree', sans-serif;
+    border: none;
+    cursor: pointer;
+}
+
+// %button-icon {
+//     width: 40px;
+//     height: 40px;
+//     align-items: center;
+//     justify-content: center;
+//     border: 1px solid $color-gray;
+//     background-color: $color-white;
+//     border-radius: 50%;
+//     background-repeat: no-repeat;
+//     background-position: center;
+// }
+
+.btn {
+    @extend %button-base;
+
+    padding: $spacing-base * 2 $spacing-base * 4;
+    font-weight: 600;
+    font-size: 16px;
+    color: $color-white;
+    border-radius: $radius-base;
+    text-transform: capitalize;
+    background-color: $color-purple;
+    transition: background-color 0.3s;
+
+    @include respond-to(tablet) {
+        padding: $spacing-base * 3 $spacing-base * 7;
+        font-size: 18px;
+    }
+
+    &:hover {
+        background-color: $color-purple-dark;
+    }
+
+    &:focus-visible {
+        outline: none;
+        box-shadow:
+            0px 1px 2px rgba(10, 13, 18, 0.05),
+            0px 0px 0px 4px #f4ebff;
+    }
+
+    &.disabled,
+    &[disabled] {
+        background-color: $color-purple-light;
+        color: $color-white;
+    }
+
+    &--rounded {
+        display: inline-flex;
+        width: 40px;
+        height: 40px;
+        padding: 0;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid $color-gray;
+        background-color: $color-white;
+        border-radius: 50%;
+        background-repeat: no-repeat;
+        background-position: center;
+
+        &:hover {
+            background-color: $color-purple-lighter;
+        }
+    }
+}
+
+.btn-icon__favorite {
+    @extend %button-base;
+    background-image: url(../../public/assets/images/svg/Favorite.svg);
+    position: absolute;
+    right: 0;
+    top: 0;
+
+    &:hover {
+        &:after {
+            opacity: 1;
+        }
+    }
+
+    &::after {
+        content: '';
+        background-image: url(../../public/assets/images/svg/Favorite-add.svg);
+        position: absolute;
+        inset: 0;
+        opacity: 0;
+        background-size: 24px;
+        background-repeat: no-repeat;
+        background-position: center;
+        transition: opacity 0.3s;
+        background-color: $color-white;
+    }
+
+    .product-card--favorite-added & {
+        background-image: url(../../public/assets/images/svg/Favorite-check.svg);
+
+        &:hover {
+            &:after {
+                background-image: url(../../public/assets/images/svg/Favorite-remove.svg);
+            }
+        }
+    }
+}

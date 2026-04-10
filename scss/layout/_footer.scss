@@ -1,0 +1,17 @@
+.footer {
+    margin-bottom: $spacing-base * 6;
+    &__list {
+        display: flex;
+        gap: $spacing-base * 4;
+        margin-bottom: $spacing-base * 4;
+        padding: $spacing-base * 2;
+        background-color: $color-gray;
+        max-width: 225px;
+        margin: 0 auto;
+        border-radius: 3em;
+
+        .btn--rounded {
+            padding: $spacing-base * 2;
+        }
+    }
+}

@@ -1,0 +1,19 @@
+//base
+@import '../scss/base/reset';
+@import '../scss/base/variables';
+@import '../scss/base/typography';
+
+//utilities
+@import '../scss/utilities/mixins';
+@import '../scss/utilities/helpers';
+
+// components
+@import '../scss/components/buttons';
+@import '../scss/components/breadcrumbs';
+@import '../scss/components/product-card';
+@import '../scss/components/forms';
+
+// layout
+@import '../scss/layout/header';
+@import '../scss/layout/footer';
+@import '../scss/layout/main';

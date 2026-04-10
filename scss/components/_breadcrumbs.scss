@@ -1,0 +1,25 @@
+.breadcrumbs {
+    display: flex;
+    font-size: 14px;
+    padding-block: $spacing-base * 3;
+    white-space: nowrap;
+    overflow-x: auto;
+
+    &__item {
+        color: $color-black;
+    }
+
+    &__link {
+        color: $color-gray-dark;
+        transition: color 0.3s ease;
+
+        &:hover {
+            color: $color-black;
+        }
+
+        &:after {
+            content: '/';
+            padding-inline: $spacing-base * 2;
+        }
+    }
+}
