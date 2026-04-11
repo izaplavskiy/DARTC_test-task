@@ -3,6 +3,7 @@ body {
     font-size: $font-size-base;
     line-height: 1.5;
     color: $color-black;
+    padding-bottom: $footer-mobile-height-full;
 
     &.menu-active {
         overflow: hidden;
@@ -38,14 +39,50 @@ section {
 }
 
 .promo-slider {
+    margin-bottom: 0;
+
+    &__list-holder {
+        position: relative;
+
+        .btn-arrow {
+            display: none;
+
+            @include respond-to(desktop) {
+                display: block;
+            }
+        }
+
+        .btn-next {
+            @include respond-to(desktop) {
+                right: calc(
+                    (100vw - ($container-max-width - ($spacing-base * 4))) / -2
+                );
+                margin-right: $spacing-base * 4;
+            }
+        }
+    }
+
     &__list {
         display: flex;
         gap: $spacing-base * 4;
         margin-right: -$spacing-base * 4;
+        padding-right: $spacing-base * 4;
         overflow-x: auto;
 
         @include respond-to(tablet) {
             justify-content: space-between;
+        }
+
+        @include respond-to(desktop) {
+            // overflow-x: initial;
+            padding-right: 0;
+            padding-right: calc(
+                (100vw - ($container-max-width - ($spacing-base * 4))) / 2
+            );
+            margin-right: calc(
+                (100vw - ($container-max-width - ($spacing-base * 4))) / -2
+            );
+            transition: transform 0.4s ease;
         }
     }
 
@@ -53,6 +90,10 @@ section {
         position: relative;
         flex: 0 0 296px;
         margin-bottom: $spacing-base * 3;
+
+        @include respond-to(desktop) {
+            flex: 0 0 500px;
+        }
     }
 }
 
@@ -63,6 +104,10 @@ section {
     &__image {
         height: 200px;
         object-fit: cover;
+
+        @include respond-to(tablet) {
+            height: 400px;
+        }
     }
 
     &__title {
@@ -88,6 +133,7 @@ section {
 
     &__button {
         align-self: flex-start;
+        width: auto;
     }
 }
 
@@ -97,8 +143,10 @@ section {
     border-radius: 16px;
 
     @include respond-to(tablet) {
-        display: flex;
+        // display: flex;
         align-items: center;
+        display: grid;
+        grid-template-columns: 2fr 1fr;
         gap: $spacing-base * 6;
     }
 
@@ -108,13 +156,12 @@ section {
 
     &__stars {
         display: flex;
-        gap: $spacing-base;
+        gap: $spacing-base * 2;
         margin-bottom: $spacing-base * 3;
     }
 
     &__title {
         color: $color-purple-dark;
-        margin-bottom: $spacing-base * 4;
     }
 
     &__text {
@@ -138,8 +185,12 @@ section {
     &__grid {
         display: grid;
         grid-template-columns: repeat(2, 1fr);
-        gap: $spacing-base * 2;
+        gap: $spacing-base * 4;
         margin-bottom: $spacing-base * 11;
+
+        @include respond-to(tablet) {
+            gap: $spacing-base * 6;
+        }
 
         .product-card {
             padding: $spacing-base * 2;
@@ -149,9 +200,21 @@ section {
                 padding: $spacing-base * 6;
             }
 
+            &__title {
+                @include respond-to(tablet) {
+                    font-size: $font-size-base * 1.25;
+                }
+            }
+
             &__image {
+                min-height: 155px;
                 border-radius: $radius-base;
                 margin-bottom: $spacing-base * 2;
+            }
+
+            &__image-link {
+                aspect-ratio: 1/1;
+                margin-bottom: $spacing-base * 3;
             }
 
             &__price {
@@ -160,10 +223,19 @@ section {
 
             &__price-current {
                 font-size: $font-size-base;
+
+                @include respond-to(tablet) {
+                    font-size: $font-size-base * 1.25;
+                }
             }
 
             &__price-old {
-                font-size: 12px;
+                font-size: $font-size-xs;
+
+                @include respond-to(tablet) {
+                    font-size: $font-size-base;
+                    line-height: 1.25;
+                }
             }
 
             &__features {
@@ -174,7 +246,6 @@ section {
 }
 
 .contact {
-    padding: $spacing-base * 6 0;
     max-width: 600px;
     margin: 0 auto;
 

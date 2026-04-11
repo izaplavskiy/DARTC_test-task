@@ -1,17 +1,43 @@
 .footer {
-    margin-bottom: $spacing-base * 6;
-    &__list {
-        display: flex;
-        gap: $spacing-base * 4;
-        margin-bottom: $spacing-base * 4;
-        padding: $spacing-base * 2;
-        background-color: $color-gray;
-        max-width: 225px;
-        margin: 0 auto;
-        border-radius: 3em;
+    position: fixed;
+    inset: auto 0 0 0;
+    background: $color-white;
+    padding-block: $spacing-base * 2;
 
-        .btn--rounded {
-            padding: $spacing-base * 2;
+    @include respond-to(desktop) {
+        display: none;
+    }
+}
+
+.cta__list {
+    display: flex;
+    gap: $spacing-base * 4;
+    margin-bottom: $spacing-base * 4;
+    padding: $spacing-base * 2;
+    background-color: $color-gray;
+    max-width: 225px;
+    margin: 0 auto;
+    border-radius: 3em;
+
+    .btn--rounded {
+        padding: $spacing-base * 2;
+    }
+
+    &.desktop-only {
+        display: none;
+
+        @include respond-to(desktop) {
+            display: flex;
+        }
+    }
+
+    .header & {
+        @include respond-to(desktop) {
+            background: transparent;
+
+            .btn--rounded {
+                border-color: $color-gray-300;
+            }
         }
     }
 }
