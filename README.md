@@ -61,39 +61,41 @@ Performance improvements:
 ## Project Structure
 
 ```
-+---dist
-|   \---assets
-|       \---images
-|           \---svg
-+---public
-|   \---assets
-|       \---images
-|           \---svg
-+---scss
-|   +---base
-|   |       _reset.scss
-|   |       _typography.scss
-|   |       _variables.scss
-|   |
-|   +---components
-|   |       _breadcrumbs.scss
-|   |       _buttons.scss
-|   |       _forms.scss
-|   |       _product-card.scss
-|   |
-|   +---layout
-|   |       _footer.scss
-|   |       _header.scss
-|   |       _main.scss
-|   |
-|   \---utilities
-|           _helpers.scss
-|           _mixins.scss
-|
-\---src
-        main.js
-        style.css
-        style.scss
+01DARTC-test
+└── DARTC-test-task
+    ├── README.md
+    ├── dist
+    │   ├── assets
+    │   │
+    │   └── index.html
+    ├── index.html
+    ├── package-lock.json
+    ├── package.json
+    ├── public
+    │   └── assets
+    │       └── images
+    │
+    ├── scss
+    │   ├── base
+    │   │   ├── _reset.scss
+    │   │   ├── _typography.scss
+    │   │   └── _variables.scss
+    │   ├── components
+    │   │   ├── _breadcrumbs.scss
+    │   │   ├── _buttons.scss
+    │   │   ├── _forms.scss
+    │   │   └── _product-card.scss
+    │   ├── layout
+    │   │   ├── _footer.scss
+    │   │   ├── _header.scss
+    │   │   └── _main.scss
+    │   └── utilities
+    │       ├── _helpers.scss
+    │       └── _mixins.scss
+    └── src
+        ├── main.js
+        ├── style.css
+        └── style.scss
 ```
 
 ---
