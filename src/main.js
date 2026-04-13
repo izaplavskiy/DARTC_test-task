@@ -43,7 +43,7 @@ const slides = document.querySelectorAll('.promo-slider__slide')
 const btnPrev = document.querySelector('.btn-prev')
 const btnNext = document.querySelector('.btn-next')
 
-const gap = 32 // если gap = $spacing-base * 4 ≈ 32px
+const gap = 16
 
 function updateButtons() {
     btnPrev.classList.toggle('disabled', slider.scrollLeft <= 0)

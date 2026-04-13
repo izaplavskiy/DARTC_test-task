@@ -143,7 +143,6 @@ section {
     border-radius: 16px;
 
     @include respond-to(tablet) {
-        // display: flex;
         align-items: center;
         display: grid;
         grid-template-columns: 2fr 1fr;
